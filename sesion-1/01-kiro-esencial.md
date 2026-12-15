@@ -165,7 +165,7 @@ miembro del equipo que ya conoce las reglas.
 - **Los hooks de tipo agente consumen créditos cada vez que se disparan.** Es la trampa más común.
 - El agente `Auto` es el más eficiente por crédito. No lo cambies hoy.
 
-Detalle completo en [docs/GESTION-CREDITOS.md](../docs/GESTION-CREDITOS.md).
+Detalle completo en [docs/GESTION-CREDITOS.md](../docs-workshop/GESTION-CREDITOS.md).
 
 ---
 

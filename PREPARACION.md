@@ -4,7 +4,7 @@ Completa esto **antes** del día de la Sesión 1. Toma entre 30 y 45 minutos.
 Si algo falla, avísale al facilitador con anticipación: resolverlo en vivo cuesta tiempo del workshop.
 
 > **¿Prefieres que te lleven de la mano, paso a paso, con instrucciones separadas para Windows y Mac?**
-> Ve directo a la **[Guía de instalación](./docs/INSTALACION.md)**. Está escrita para que cualquier
+> Ve directo a la **[Guía de instalación](./docs-workshop/INSTALACION.md)**. Está escrita para que cualquier
 > persona la siga, aunque nunca haya instalado nada de esto. Esta página es el resumen; la guía es el
 > detalle.
 
@@ -13,7 +13,7 @@ Si algo falla, avísale al facilitador con anticipación: resolverlo en vivo cue
 ## Resumen: qué necesitas
 
 Esta tabla es el checklist rápido. Cada punto está explicado paso a paso en la
-[Guía de instalación](./docs/INSTALACION.md).
+[Guía de instalación](./docs-workshop/INSTALACION.md).
 
 | # | Requisito | Bloqueante | Tiempo |
 |---|-----------|:----------:|--------|
@@ -53,7 +53,7 @@ Si responde, el punto 1 está listo.
 
 ## 2. Créditos de Kiro
 
-Este es el punto que más problemas causa. Lee [docs/GESTION-CREDITOS.md](./docs/GESTION-CREDITOS.md)
+Este es el punto que más problemas causa. Lee [docs/GESTION-CREDITOS.md](./docs-workshop/GESTION-CREDITOS.md)
 completo, pero lo esencial:
 
 - El plan **Free** incluye **50 créditos al mes**, que no se acumulan de un mes al siguiente.
@@ -188,7 +188,7 @@ aws sts get-caller-identity --profile workshop-kiro
 ## 7. Clonar y probar el proyecto base
 
 ```bash
-git clone https://github.com/carlosmerlo23/workshop-kiro-fdlm.git workshop-kiro-fdlm
+git clone https://github.com/Carlosmerlo-escala/workshop-kiro-fdlm.git workshop-kiro-fdlm
 cd workshop-kiro-fdlm
 npm install
 npm test
@@ -236,7 +236,7 @@ Marca todo antes del día del workshop:
 | Problema | Causa probable | Solución |
 |----------|----------------|----------|
 | Kiro no responde en el chat | Sesión expirada | Cerrar y volver a iniciar sesión con Builder ID |
-| Kiro responde "sin créditos" | Cuota mensual agotada | Ver [GESTION-CREDITOS.md](./docs/GESTION-CREDITOS.md); trabajar en pareja |
+| Kiro responde "sin créditos" | Cuota mensual agotada | Ver [GESTION-CREDITOS.md](./docs-workshop/GESTION-CREDITOS.md); trabajar en pareja |
 | `uvx: command not found` | `uv` no está en el PATH | Reabrir la terminal; si persiste, reinstalar `uv` |
 | `npm install` falla por proxy corporativo | Red restringida | Configurar `npm config set proxy` con los datos de TI |
 | `node: command not found` en la terminal de Kiro | Terminal abierta antes de instalar Node | Cerrar y reabrir la terminal integrada |

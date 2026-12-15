@@ -124,7 +124,7 @@ Cinco minutos de preparación:
 - [ ] Confirmar que los servidores MCP siguen conectados (se necesitan en el Lab 5)
 - [ ] Créditos revisados y reportados si están justos
 - [ ] Leer el diagrama de arquitectura objetivo en
-      [docs/CASO-NEGOCIO.md](../docs/CASO-NEGOCIO.md#a-dónde-llega-en-la-sesión-2)
+      [docs/CASO-NEGOCIO.md](../docs-workshop/CASO-NEGOCIO.md#a-dónde-llega-en-la-sesión-2)
 - [ ] Opcional: si tienes cuenta AWS, verificar `aws sts get-caller-identity`
 
 ---

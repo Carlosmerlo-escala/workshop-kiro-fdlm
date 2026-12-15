@@ -93,7 +93,7 @@ antes de encenderlo.
 
 > El ejemplo es a propósito sencillo, para que la atención esté en **cómo se usa Kiro**, no en
 > entender un negocio complicado. Si te interesa el contexto del ejemplo, está en
-> [docs/CASO-NEGOCIO.md](./docs/CASO-NEGOCIO.md).
+> [docs/CASO-NEGOCIO.md](./docs-workshop/CASO-NEGOCIO.md).
 
 ---
 
@@ -115,11 +115,11 @@ flowchart LR
 | Paso | Qué es | Cuándo | Enlace |
 |------|--------|--------|--------|
 | 1 | **Requisitos y preparación** — qué necesitas tener listo | Antes del workshop | [PREPARACION.md](./PREPARACION.md) |
-| 2 | **Guía de instalación** — paso a paso, con Windows y Mac | Antes del workshop | [docs/INSTALACION.md](./docs/INSTALACION.md) |
+| 2 | **Guía de instalación** — paso a paso, con Windows y Mac | Antes del workshop | [docs/INSTALACION.md](./docs-workshop/INSTALACION.md) |
 | 3 | **Sesión 1** — construir mejor y más rápido | Día 1 | [sesion-1/](./sesion-1/00-bienvenida.md) |
 | 4 | **Sesión 2** — llevarlo a la nube | Día 2 | [sesion-2/](./sesion-2/00-recap.md) |
 
-> **Consejo:** si algún término te resulta extraño, abre el [Glosario sin miedo](./docs/GLOSARIO.md).
+> **Consejo:** si algún término te resulta extraño, abre el [Glosario sin miedo](./docs-workshop/GLOSARIO.md).
 > Explica en palabras simples qué es una terminal, un repositorio, la nube y todo lo demás.
 
 ---
@@ -138,7 +138,7 @@ Al terminar las dos sesiones, cada participante habrá:
 8. Salido con un plan concreto para empezar a usarlo en su día a día.
 
 > Las palabras técnicas de esta lista (infraestructura, producción, monitoreo) se explican en el
-> [Glosario](./docs/GLOSARIO.md) y a lo largo de las sesiones. No hace falta conocerlas de antemano.
+> [Glosario](./docs-workshop/GLOSARIO.md) y a lo largo de las sesiones. No hace falta conocerlas de antemano.
 
 ---
 
@@ -210,13 +210,13 @@ Dedica 45 minutos **antes** del workshop a dejar todo listo. Si llegas el día c
 instaladas, aprovechas cada minuto de las sesiones.
 
 1. Lee y completa el checklist de [PREPARACION.md](./PREPARACION.md).
-2. Sigue la [Guía de instalación paso a paso](./docs/INSTALACION.md) (con instrucciones separadas
+2. Sigue la [Guía de instalación paso a paso](./docs-workshop/INSTALACION.md) (con instrucciones separadas
    para Windows y para Mac).
 
 Dos cosas no se pueden dejar para último momento:
 
 - **Tener la cuenta de Kiro activa.** Es gratis y toma 10 minutos. La guía de instalación te lleva
-  de la mano. Detalles sobre planes y créditos en [docs/GESTION-CREDITOS.md](./docs/GESTION-CREDITOS.md).
+  de la mano. Detalles sobre planes y créditos en [docs/GESTION-CREDITOS.md](./docs-workshop/GESTION-CREDITOS.md).
 - **Instalar las herramientas base.** Son descargas sencillas; la guía tiene el enlace y los pasos
   de cada una.
 
@@ -291,7 +291,7 @@ workshop-kiro-fdlm/
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/carlosmerlo23/workshop-kiro-fdlm.git workshop-kiro-fdlm
+git clone https://github.com/Carlosmerlo-escala/workshop-kiro-fdlm.git workshop-kiro-fdlm
 cd workshop-kiro-fdlm
 
 # 2. Instalar dependencias

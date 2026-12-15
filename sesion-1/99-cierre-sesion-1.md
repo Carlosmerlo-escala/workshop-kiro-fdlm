@@ -1,6 +1,6 @@
 # Cierre de la Sesión 1
 
-**Sesión 1 · Minuto 106–120 · 14 minutos**
+**Sesión 1 · Viernes 18 de diciembre · Minuto 106–120 · 14 minutos**
 
 ---
 
@@ -44,9 +44,9 @@ steering. Si depende de que alguien se acuerde, va en un hook.
 
 ## Ronda rápida (5 min)
 
-Antes de cerrar, tres preguntas a la sala. Son cortas y sirven para el plan de adopción de mañana.
+Antes de cerrar, tres preguntas a la sala. Son cortas y sirven para el plan de adopción de la Sesión 2 (miércoles 23 de diciembre).
 
-**1. ¿Cuál de los cuatro labs les ahorraría más tiempo el lunes?**
+**1. ¿Cuál de los cuatro labs les ahorraría más tiempo la próxima semana?**
 
 No hay respuesta correcta. Suelen dividirse: quien mantiene código heredado dice el Lab 1; quien
 lidera un equipo dice el Lab 2. Ambos tienen razón, y es útil que la sala lo escuche.
@@ -71,8 +71,13 @@ Créditos consumidos en la Sesión 1: ______________
 Créditos disponibles para la Sesión 2: ______________
 ```
 
-Si te quedan **menos de 20 créditos**, avísale al facilitador ahora. La Sesión 2 es más intensiva
-en generación que la primera y conviene resolver el licenciamiento antes, no durante.
+La Sesión 2 consume entre 19 y 28 créditos. Si te quedan **menos de 30 créditos**, avísale al
+facilitador ahora. Es más intensiva en generación que la primera y conviene resolver el
+licenciamiento antes, no durante.
+
+Los créditos del plan Free se reinician el primer día del mes (UTC). Como el 23 de diciembre sigue
+siendo diciembre, **no hay recarga entre sesiones**: lo que te quede hoy es lo que tendrás el
+miércoles 23. Entre sesiones no uses Kiro por tu cuenta.
 
 ---
 
@@ -109,20 +114,32 @@ Cada lab tiene una sección **Para después** con lo que no cupo en el bloque. L
 
 | Lab | Para después | Por qué vale |
 |-----|--------------|--------------|
-| Lab 1 | Los otros tres defectos del código | Uno de ellos es el que resolvemos mañana |
+| Lab 1 | Los otros tres defectos del código | Uno de ellos es el que resolvemos en la Sesión 2 |
 | Lab 2 | Escribir el steering de un repositorio propio | Media hora que cambia todas tus interacciones siguientes |
 | Lab 3 | El hook de agente que exige tests | Muestra cuándo sí vale gastar créditos en un hook |
 | Lab 4 | El servidor MCP de precios | Estimar el costo de una arquitectura antes de construirla |
 
 ---
 
-## Antes de la Sesión 2
+## Entre sesiones (5 días: viernes 18 → miércoles 23 de diciembre)
 
-Cinco minutos de preparación:
 
-- [ ] Commit y push de tu rama: `git push -u origin workshop/<tu-nombre>`
+Qué conservar. Todo esto debe seguir igual el miércoles:
+
+
+- [ ] **Tu rama de trabajo** `workshop/<tu-nombre>` con todo commiteado y subido:
+      `git push -u origin workshop/<tu-nombre>`. No la borres ni cambies de rama.
+- [ ] **El MCP configurado:** `.kiro/settings/mcp.json` forma parte de tu rama (verifica que esté
+      en el commit). No desinstales `uv` ni borres el caché de `uvx`.
+- [ ] **Tus créditos:** no los gastes. No hay recarga hasta el 1 de enero. Anota cuántos te quedan.
+- [ ] Mantén la misma carpeta del proyecto y no reinstales Kiro. Si Kiro pide volver a iniciar
+      sesión, usa la misma cuenta.
+
+
+Y antes de la Sesión 2:
+
 - [ ] Confirmar que los servidores MCP siguen conectados (se necesitan en el Lab 5)
-- [ ] Créditos revisados y reportados si están justos
+- [ ] Créditos revisados y reportados si están justos (menos de 30)
 - [ ] Leer el diagrama de arquitectura objetivo en
       [docs/CASO-NEGOCIO.md](../docs-workshop/CASO-NEGOCIO.md#a-dónde-llega-en-la-sesión-2)
 - [ ] Opcional: si tienes cuenta AWS, verificar `aws sts get-caller-identity`
@@ -131,9 +148,9 @@ Cinco minutos de preparación:
 
 ## Pregunta para pensar
 
-> De todo lo que hiciste hoy, **¿qué habrías podido llevar a tu trabajo mañana mismo?**
+> De todo lo que hiciste hoy, **¿qué habrías podido llevar a tu trabajo el lunes mismo?**
 
-No la respondas ahora. Tráela a la Sesión 2: el plan de adopción del cierre se construye con esas
+No la respondas ahora. Tienes 5 días para pensarla: tráela a la Sesión 2 del miércoles 23. El plan de adopción del cierre se construye con esas
 respuestas, no con una plantilla genérica.
 
 ---

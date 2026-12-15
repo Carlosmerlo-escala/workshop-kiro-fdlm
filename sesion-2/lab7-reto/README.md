@@ -175,7 +175,7 @@ Tres cosas, en el bloque de cierre:
 3. **El prompt que mejor les funcionó**, textual.
 
 El tercer punto es el más útil para la sala. Los prompts que funcionaron son lo que la gente se lleva
-y usa el lunes.
+y usa en su trabajo.
 
 ---
 

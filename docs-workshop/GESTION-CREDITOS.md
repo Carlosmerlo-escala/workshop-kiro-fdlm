@@ -1,6 +1,6 @@
 # Gestión de créditos y licencias de Kiro
 
-Un workshop hands-on de 4 horas consume créditos reales. Este documento existe para que nadie se
+Un workshop hands-on de dos sesiones de 2 horas (viernes 18 y miércoles 23 de diciembre) consume créditos reales. Este documento existe para que nadie se
 quede sin poder trabajar a mitad del Lab 5.
 
 Léelo completo si eres el facilitador. Si eres participante, con las secciones 1, 2 y 5 es suficiente.
@@ -43,15 +43,23 @@ Otros datos relevantes:
 - Los créditos **no se acumulan**: lo que no uses en el mes se pierde al reiniciar el ciclo.
 - Los planes de pago admiten **consumo por encima de la cuota** a $0,04 USD por crédito, desactivado
   por defecto.
-- Al acceder a Kiro por **primera vez** se otorgan **500 créditos de bonificación válidos por 14 días**,
-  incluso en el plan Free.
+- **Bono de bienvenida: no verificado.** Una versión anterior de este documento afirmaba 500 créditos por 14 días al acceder por primera vez. Las páginas oficiales vigentes (precios y facturación, consultadas el 15 de diciembre de 2026) **no lo mencionan**, así que no se debe contar con él. Lo que sí documentan es una prueba para quien sube por primera vez a un plan de pago (ver sección 2.1).
 - Las suscripciones son **por usuario**. No se comparten entre miembros de un equipo.
 - Colombia está entre los países donde se pueden adquirir planes de pago.
 
-> Fuentes: [Kiro — Pricing](https://kiro.dev/pricing/) y
-> [Kiro — Announcing new pricing plans and Auto](https://kiro.dev/blog/new-pricing-plans-and-auto/).
-> Contenido reformulado para cumplir con restricciones de licenciamiento. Los precios y cuotas
-> cambian; **verifícalos en kiro.dev antes de cada edición del workshop**.
+### 2.1 Qué dicen hoy las fuentes oficiales (consultadas el 15 de diciembre de 2026)
+
+| Dato | Qué dice la fuente | Fuente |
+|------|--------------------|--------|
+| Créditos del plan Free | 50 por mes; límites fijos, sin créditos adicionales en el plan Free | [kiro.dev/docs/billing](https://kiro.dev/docs/billing/) |
+| Reinicio de créditos | Los créditos del plan se renuevan al inicio del siguiente ciclo. La facturación es por mes calendario (UTC) | [related-questions](https://kiro.dev/docs/billing/related-questions/) |
+| Bono de bienvenida al crear cuenta | **No aparece** en las páginas de precios ni de facturación | kiro.dev/pricing y /docs/billing |
+| Prueba gratis | Solo en la **primera subida** de Free a un plan de pago: resto del mes en Pro sin costo y 500 créditos de prueba válidos 12 meses | [kiro.dev/docs/billing](https://kiro.dev/docs/billing/) |
+| Precios de planes de pago | Pro $20, Pro+ $40, Pro Max $100, Power $200 por mes | [kiro.dev/pricing](https://kiro.dev/pricing/) |
+
+Los datos de la tabla de la sección 2 coinciden con esa consulta, salvo el bono de bienvenida, que se
+retira por no poder verificarse. Los precios y cuotas cambian; **verifícalos en kiro.dev antes de cada edición**.
+Fuente adicional: [Kiro — Announcing new pricing plans and Auto](https://kiro.dev/blog/new-pricing-plans-and-auto/).
 
 ---
 
@@ -88,12 +96,45 @@ control.
 
 ---
 
+### 3.1 ¿Alcanzan 50 créditos para las dos sesiones? (viernes 18 y miércoles 23 de diciembre)
+
+Con las cifras de la tabla anterior, que son estimaciones de planeación:
+
+| | Sesión 1 (labs 1–4) | Sesión 2 (labs 5–7) | Total |
+|---|:---:|:---:|:---:|
+| Consumo estimado por participante | 11 – 18 | 19 – 28 | 30 – 46 |
+| Saldo restante sobre 50 | 32 – 39 al terminar | 4 – 20 al terminar | |
+
+- **Sí alcanzan, con margen de 4 a 20 créditos.** En el peor caso (46) quedan solo 4 créditos de colchón,
+  es decir, 8 % del plan. Cualquier consumo ajeno al workshop en diciembre lo agota.
+- **El cambio de mes no afecta.** El 18 y el 23 de diciembre están en el mismo mes calendario, y la
+  facturación es por mes calendario en UTC (ver 2.1). No hay recarga entre sesiones: las dos comparten
+  una sola cuota de 50. La recarga llega el 1 de enero. Ojo: el corte es en UTC, no en hora de Colombia.
+- **Sin bono de bienvenida.** Como no está verificado, no se suma al cálculo.
+- **El saldo de diciembre cuenta.** Quien haya usado Kiro del 1 al 17 de diciembre llega con menos de 50.
+
+Riesgos y qué hacer:
+
+| Riesgo | Recomendación concreta |
+|--------|------------------------|
+| Participante que ya gastó créditos en diciembre | Pedirle el saldo antes del viernes 18. Con menos de 46, va en **pareja** (una máquina, una cuota) |
+| Gasto de créditos entre sesiones | Indicar que no usen Kiro por su cuenta del 19 al 22 de diciembre |
+| Sesión 1 más cara de lo estimado | En el cierre de la Sesión 1 cada persona anota su saldo. Con menos de 30, pareja en la Sesión 2 |
+| Se agota la cuota en la Sesión 2 | Recortar en este orden: (1) las iteraciones del Lab 5, (2) el Lab 7 se sigue en pareja o solo en observación, (3) pasar al Lab 6 con `soluciones/` |
+| Hooks de tipo agente | Usar solo hooks de comando (cuestan cero créditos) |
+| Muchas personas sin margen | Trabajar en **parejas desde el inicio de la Sesión 2**: dobla el margen y el Lab 5 es el más caro |
+
+Alternativa de contingencia, solo si hay personas sin cuota: la documentación de Kiro indica que la
+**primera subida** de Free a un plan de pago da el resto del mes sin costo en Pro y 500 créditos de prueba válidos 12
+meses, y que la primera factura llega el 1 del mes siguiente. Esto **no se verificó** en la práctica
+(por ejemplo, si exige tarjeta o cómo se cancela antes de cobrar), por lo que debe decidirlo cada persona
+y no se da como parte del plan base.
+
 ## 4. Escenarios de licenciamiento
 
 ### Escenario A — Kiro Pro provisto por AWS (preferido)
 
-Si AWS provee suscripciones Pro para los participantes, el problema desaparece: 1.000 créditos por
-persona son más que suficientes para 4 horas, con margen para experimentar después del workshop.
+Si AWS provee suscripciones Pro para los participantes, el problema desaparece: 1.000 créditos por persona son más que suficientes para las dos sesiones, con margen para experimentar después del workshop.
 
 **Qué confirmar antes:**
 - [ ] Número de licencias disponibles y si cubren a todos los participantes
@@ -109,11 +150,11 @@ en Kiro con él. Obtiene 50 créditos mensuales.
 
 **Cómo hacerlo funcionar:**
 
-1. **Cuentas nuevas, creadas en la ventana correcta.** Si el participante nunca ha usado Kiro, que
-   cree la cuenta **dentro de los 14 días previos** al workshop para aprovechar los 500 créditos de
-   bienvenida. Creada antes, el bono expira.
+1. **Cuenta creada y probada antes de la Sesión 1.** Sin bono de bienvenida verificado, la fecha de
+   creación de la cuenta no cambia el saldo: son 50 créditos. Que la creen con tiempo y hagan solo la
+   prueba de una línea.
 2. **Cuota intacta.** Pedir en la preparación que no consuman créditos explorando por su cuenta la
-   semana previa. Suena contraintuitivo, pero es la diferencia entre terminar el Lab 7 y no llegar.
+   semana previa ni **entre las dos sesiones**. Suena contraintuitivo, pero es la diferencia entre terminar el Lab 7 y no llegar.
 3. **Trabajo en parejas.** Dos personas, una máquina, una cuota. Además mejora el aprendizaje: uno
    conduce, el otro piensa el prompt. Duplica el margen de créditos.
 4. **Usar `Auto`, no modelos premium.** Es lo más eficiente por crédito y en el plan Free es de todos
@@ -161,7 +202,7 @@ Antes de la Sesión 1:
 
 - [ ] Sé cuál es mi plan (Free / Pro / otro)
 - [ ] Verifiqué mis créditos disponibles en el panel de uso de Kiro
-- [ ] Tengo al menos 45 créditos disponibles, o ya avisé al facilitador que no
+- [ ] Tengo al menos 46 créditos disponibles, o ya avisé al facilitador que no
 - [ ] Sé que el agente por defecto es `Auto` y que no debo cambiarlo a un modelo premium
 - [ ] Entiendo que un hook de tipo agente consume créditos cada vez que se dispara
 

@@ -91,7 +91,7 @@ No. Y entender por qué es importante:
 ```
 
 Las dos capas se necesitan. El steering **evita** el error; el pipeline lo **detecta** si igual
-ocurrió. Si mañana alguien escribe una plantilla a mano en el Notepad, el steering no lo alcanza pero
+ocurrió. Si más adelante alguien escribe una plantilla a mano en el Notepad, el steering no lo alcanza pero
 el pipeline sí.
 
 ---

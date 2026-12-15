@@ -17,8 +17,8 @@ hacer en cada sesión.
 | **Modalidad** | Presencial o virtual |
 | **Para quién** | Cualquier persona con curiosidad. No se necesita experiencia previa |
 | **Idioma** | Español |
-| **Fechas** | `[POR DEFINIR]` |
-| **Horario** | `[POR DEFINIR]` |
+| **Fechas** | Sesión 1: viernes 18 de diciembre · Sesión 2: miércoles 23 de diciembre (5 días entre ambas, con fin de semana en medio) |
+| **Horario** | `[POR DEFINIR]`: horario aún sin confirmar (2 horas por sesión) |
 | **Herramienta principal** | [Kiro](https://kiro.dev), el asistente de desarrollo con IA de AWS |
 
 ---
@@ -116,8 +116,8 @@ flowchart LR
 |------|--------|--------|--------|
 | 1 | **Requisitos y preparación** — qué necesitas tener listo | Antes del workshop | [PREPARACION.md](./PREPARACION.md) |
 | 2 | **Guía de instalación** — paso a paso, con Windows y Mac | Antes del workshop | [docs/INSTALACION.md](./docs-workshop/INSTALACION.md) |
-| 3 | **Sesión 1** — construir mejor y más rápido | Día 1 | [sesion-1/](./sesion-1/00-bienvenida.md) |
-| 4 | **Sesión 2** — llevarlo a la nube | Día 2 | [sesion-2/](./sesion-2/00-recap.md) |
+| 3 | **Sesión 1** — construir mejor y más rápido | Viernes 18 de diciembre | [sesion-1/](./sesion-1/00-bienvenida.md) |
+| 4 | **Sesión 2** — llevarlo a la nube | Miércoles 23 de diciembre | [sesion-2/](./sesion-2/00-recap.md) |
 
 > **Consejo:** si algún término te resulta extraño, abre el [Glosario sin miedo](./docs-workshop/GLOSARIO.md).
 > Explica en palabras simples qué es una terminal, un repositorio, la nube y todo lo demás.
@@ -197,16 +197,22 @@ Cada lab está partido en dos:
 
 - **Ruta guiada:** lo que se hace en vivo. Está dimensionada para el bloque de tiempo y asume que es
   la primera vez que el participante usa Kiro.
-- **Para después:** extensiones, variantes y los temas que no caben en 4 horas. Quedan en el mismo
+- **Para después:** extensiones, variantes y los temas que no caben en dos sesiones de 2 horas. Quedan en el mismo
   documento para que el repositorio siga sirviendo cuando el participante vuelva solo.
 
 Si vas retrasado, la ruta guiada es lo que no se salta. El resto puede esperar.
+
+**Holgura real.** Cada agenda suma exactamente 120 minutos y no tiene colchón. Los bloques de lab
+tienen entre 1 y 4 minutos libres sobre el cálculo (contexto 2–3 min + prompts a 3–4 min + review
+3–4 min). El Lab 5 es el más justo: sus 6 prompts guiados más 2 iteraciones llenan los 34 minutos.
+Si hay retraso, se recortan en este orden: las iteraciones del Lab 5, el Lab 7 (reto) y la ronda de
+preguntas del cierre. Los breaks y la ruta guiada no se tocan.
 
 ---
 
 ## Antes de empezar (importante)
 
-Dedica 45 minutos **antes** del workshop a dejar todo listo. Si llegas el día con las herramientas
+Dedica 45 minutos **antes** de la Sesión 1 (viernes 18 de diciembre) a dejar todo listo. Si llegas el día con las herramientas
 instaladas, aprovechas cada minuto de las sesiones.
 
 1. Lee y completa el checklist de [PREPARACION.md](./PREPARACION.md).
@@ -219,6 +225,9 @@ Dos cosas no se pueden dejar para último momento:
   de la mano. Detalles sobre planes y créditos en [docs/GESTION-CREDITOS.md](./docs-workshop/GESTION-CREDITOS.md).
 - **Instalar las herramientas base.** Son descargas sencillas; la guía tiene el enlace y los pasos
   de cada una.
+
+Entre las dos sesiones pasan 5 días (viernes 18 → miércoles 23 de diciembre). Qué hacer en ese
+intervalo está en [PREPARACION.md](./PREPARACION.md#entre-las-dos-sesiones).
 
 > ¿Nunca instalaste nada de esto? Es normal, y la guía está hecha exactamente para ese caso. Si te
 > atascas, escribe al canal de soporte del workshop antes del día de la sesión.

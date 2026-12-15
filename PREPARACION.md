@@ -1,6 +1,7 @@
 # Preparación previa al workshop
 
-Completa esto **antes** del día de la Sesión 1. Toma entre 30 y 45 minutos.
+Completa esto **antes** del día de la Sesión 1 (viernes 18 de diciembre). Toma entre 30 y 45 minutos.
+La Sesión 2 es el miércoles 23 de diciembre; qué hacer entre ambas está en [Entre las dos sesiones](#entre-las-dos-sesiones).
 Si algo falla, avísale al facilitador con anticipación: resolverlo en vivo cuesta tiempo del workshop.
 
 > **¿Prefieres que te lleven de la mano, paso a paso, con instrucciones separadas para Windows y Mac?**
@@ -18,7 +19,7 @@ Esta tabla es el checklist rápido. Cada punto está explicado paso a paso en la
 | # | Requisito | Bloqueante | Tiempo |
 |---|-----------|:----------:|--------|
 | 1 | Kiro IDE instalado y con sesión iniciada | Sí | 10 min |
-| 2 | Créditos de Kiro disponibles (mínimo 45) | Sí | 5 min |
+| 2 | Créditos de Kiro disponibles (idealmente los 50 del mes, mínimo 46) | Sí | 5 min |
 | 3 | Git configurado y acceso a GitHub | Sí | 5 min |
 | 4 | Node.js 20 o superior | Sí | 5 min |
 | 5 | Python 3.10+ y `uv` (para MCP) | Sí (Labs 4 y 5) | 10 min |
@@ -57,8 +58,9 @@ Este es el punto que más problemas causa. Lee [docs/GESTION-CREDITOS.md](./docs
 completo, pero lo esencial:
 
 - El plan **Free** incluye **50 créditos al mes**, que no se acumulan de un mes al siguiente.
-- El workshop consume aproximadamente **35 a 45 créditos** en total.
-- Si ya usaste créditos este mes, es probable que no te alcancen.
+- Las dos sesiones consumen aproximadamente **30 a 46 créditos** en total (Sesión 1: 11 a 18; Sesión 2: 19 a 28).
+- Las dos fechas (18 y 23 de diciembre) caen en el mismo mes: **los 50 créditos son para las dos sesiones juntas** y no se recargan entre una y otra. Se reinician el 1 de enero.
+- Si ya usaste créditos en diciembre, es probable que no te alcancen.
 
 ### Verifica tus créditos
 
@@ -70,13 +72,14 @@ Créditos usados este mes: ______________
 Créditos disponibles: ______________
 ```
 
-Reporta este dato al facilitador. Si tienes **menos de 45 créditos disponibles**, el facilitador
+Reporta este dato al facilitador. Si tienes **menos de 46 créditos disponibles**, el facilitador
 te asignará una pareja de trabajo o una licencia Pro si hay disponibles.
 
-> **Nota sobre créditos de bienvenida:** cuando accedes a Kiro por primera vez recibes 500 créditos
-> de bonificación válidos por 14 días. Si nunca has usado Kiro, **crea tu cuenta dentro de los 14 días
-> previos al workshop** para tener ese margen disponible durante las sesiones. Si la creas antes, el
-> bono puede haber expirado.
+> **Sobre créditos de bienvenida:** la documentación oficial vigente de Kiro
+> ([precios](https://kiro.dev/pricing/) y [facturación](https://kiro.dev/docs/billing/), consultadas el
+> 15 de diciembre de 2026) **no menciona un bono de bienvenida** para cuentas nuevas del plan Free.
+> Los 500 créditos de prueba que sí aparecen son para quien sube por primera vez a un plan de pago.
+> **No cuentes con créditos extra:** planifica con los 50 del plan Free.
 
 ---
 
@@ -214,6 +217,21 @@ Cuatro bloques: dos comprobantes aprobados y dos transacciones rechazadas
 > Si te parece raro que una de esas dos se rechace, tomá nota. En el Lab 1 lo revisamos.
 
 Finalmente, abre la carpeta en Kiro: **File → Open Folder → `workshop-kiro-fdlm`**.
+
+---
+
+## Entre las dos sesiones
+
+Pasan 5 días (viernes 18 → miércoles 23 de diciembre, con fin de semana en medio). Para llegar bien
+a la Sesión 2:
+
+1. **Conserva tu rama de trabajo.** Al cerrar la Sesión 1, haz commit y push de `workshop/<tu-nombre>`.
+   No la borres ni trabajes en otra.
+2. **Conserva el MCP configurado.** `.kiro/settings/mcp.json` viaja en tu rama. No desinstales `uv`.
+3. **Protege tus créditos.** No uses Kiro por tu cuenta entre sesiones: los créditos no se recargan
+   hasta el 1 de enero y lo que gastes sale de la Sesión 2.
+4. **Antes del miércoles (5 minutos):** abre el proyecto, corre `git status` y `npm test`, y verifica que Kiro
+   siga con sesión iniciada y los servidores MCP conectados.
 
 ---
 

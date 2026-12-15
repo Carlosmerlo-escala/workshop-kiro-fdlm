@@ -27,7 +27,7 @@ El facilitador suma con la rúbrica de [lab7-reto](./lab7-reto/README.md#rúbric
 
 ---
 
-## 2. Lo que se construyó en 4 horas (2 min)
+## 2. Lo que se construyó en dos sesiones (2 min)
 
 ```
 ┌───────────────────────────────────────────────────────────────────┐
@@ -129,7 +129,7 @@ Y ahora vuelve a la pregunta del ice-breaker de la Sesión 1:
 > *¿Cuál es la tarea de tu trabajo que más tiempo te quita y menos te aporta?*
 
 ¿Es una de las que vimos hoy? Si sí, ya sabes por dónde empezar. Si no, vale la pena revisar si Kiro
-tiene algo que decir al respecto: probablemente sí, y no lo cubrimos en cuatro horas.
+tiene algo que decir al respecto: probablemente sí, y no lo cubrimos en dos sesiones.
 
 ---
 
@@ -140,7 +140,7 @@ Créditos usados en total: ______________
 Créditos restantes este mes: ______________
 ```
 
-Este dato importa para dimensionar el licenciamiento. Cuatro horas de trabajo intensivo dan una
+Este dato importa para dimensionar el licenciamiento. Dos sesiones de trabajo intensivo dan una
 referencia razonable de lo que consume una jornada real de desarrollo asistido.
 
 ---
@@ -153,7 +153,7 @@ referencia razonable de lo que consume una jornada real de desarrollo asistido.
 │   Kiro no reemplaza el criterio del equipo. Lo libera del         │
 │   trabajo que no lo necesitaba.                                   │
 │                                                                   │
-│   Las cuatro horas de hoy no fueron sobre escribir código más     │
+│   Las dos sesiones no fueron sobre escribir código más     │
 │   rápido. Fueron sobre dejar de posponer lo que siempre queda     │
 │   para después: documentar, testear los bordes, escribir el       │
 │   runbook, validar la infraestructura antes de desplegarla.       │

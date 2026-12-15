@@ -148,7 +148,7 @@ CloudFormation. Lo relevante es otro:
 
 En una entidad financiera, esa diferencia es la que decide si el artefacto se puede auditar.
 
-### 2.4 Una consulta que vas a usar mañana
+### 2.4 Una consulta que vas a usar esta semana
 
 > Consultando la documentación oficial, dame los tipos de recurso de CloudFormation que necesito para
 > exponer una API REST con API Gateway que invoque una función Lambda, incluyendo el permiso de

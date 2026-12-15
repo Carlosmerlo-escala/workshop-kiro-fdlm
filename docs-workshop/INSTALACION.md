@@ -119,10 +119,11 @@ flowchart LR
 ### Sobre los créditos (importante)
 
 El plan gratuito de Kiro incluye **50 créditos al mes**. El workshop consume entre 30 y 46, así que
-alcanzan **si llegas con la cuenta sin usar ese mes**.
+alcanzan **si llegas con la cuenta sin usar ese mes**. Las dos sesiones (viernes 18 y miércoles 23 de
+diciembre) caen en el mismo mes, así que comparten los mismos 50 créditos.
 
-> **Consejo:** crea tu cuenta **dentro de los 14 días previos** al workshop. Las cuentas nuevas
-> reciben créditos de bienvenida adicionales válidos por dos semanas, lo que te da margen de sobra.
+> **Importante:** no cuentes con créditos de bienvenida extra: la documentación oficial vigente de Kiro
+> no los menciona. Entre las dos sesiones no uses Kiro por tu cuenta, para no gastar créditos.
 
 Más detalle en [GESTION-CREDITOS.md](./GESTION-CREDITOS.md). Si tienes dudas de si te alcanzan,
 pregúntale al facilitador antes del workshop.
@@ -314,7 +315,7 @@ Marca cada casilla. Si todas están marcadas, llegarás al workshop sin sorpresa
 
 - [ ] **Kiro** instalado y abre correctamente
 - [ ] **Sesión iniciada** en Kiro (responde en el chat)
-- [ ] **Créditos** revisados (al menos 45 disponibles, o avisé al facilitador)
+- [ ] **Créditos** revisados (al menos 46 disponibles, o avisé al facilitador)
 - [ ] `git --version` responde
 - [ ] `node --version` responde con v20 o superior
 - [ ] `uv --version` responde

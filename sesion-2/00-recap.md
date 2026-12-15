@@ -1,12 +1,12 @@
 # Recap y objetivos de la Sesión 2
 
-**Sesión 2 · Minuto 00–06 · 6 minutos**
+**Sesión 2 · Miércoles 23 de diciembre · Minuto 00–06 · 6 minutos**
 
 ---
 
 ## Dónde quedamos
 
-En la Sesión 1 configuramos Kiro para que trabaje como parte del equipo:
+En la Sesión 1 (viernes 18 de diciembre, hace 5 días) configuramos Kiro para que trabaje como parte del equipo:
 
 | Lo que hicimos | Lo que quedó en el repositorio |
 |----------------|-------------------------------|
@@ -36,7 +36,8 @@ Y en el chat de Kiro:
 
 > Lista las herramientas MCP que tienes disponibles.
 
-Si los servidores no responden, reconéctalos desde el panel **MCP Server** antes de seguir. El Lab 5
+Pasaron 5 días: lo que debe seguir en pie es tu rama `workshop/<tu-nombre>`, el MCP configurado
+(`.kiro/settings/mcp.json`) y tus créditos. Si los servidores no responden, reconéctalos desde el panel **MCP Server** antes de seguir. El Lab 5
 depende de ellos.
 
 ### Créditos
@@ -45,7 +46,7 @@ depende de ellos.
 Créditos disponibles: ______________
 ```
 
-Si tienes menos de 20, avisa ahora. Esta sesión genera más que la anterior.
+Esta sesión consume entre 19 y 28. Si tienes menos de 30, avisa ahora. Genera más que la anterior. Los créditos no se recargaron desde el viernes 18 (siguen en diciembre).
 
 > **Si no estuviste en la Sesión 1** o perdiste tu trabajo: copia los artefactos de referencia desde
 > `soluciones/steering/`, `soluciones/hooks/` y `soluciones/mcp/` a sus rutas en `.kiro/`. Toma dos

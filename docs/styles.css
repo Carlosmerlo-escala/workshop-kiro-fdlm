@@ -428,3 +428,5 @@ code {
   .reto-e { flex-wrap: wrap; }
   .reto-pts { margin-left: 0; }
 }
+.portada-fechas { margin: 0 0 20px; font-size: 1rem; color: var(--texto-tenue); }
+.portada-fechas strong { color: var(--menta-claro); }

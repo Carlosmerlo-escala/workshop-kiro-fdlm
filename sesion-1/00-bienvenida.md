@@ -1,6 +1,6 @@
 # Bienvenida y objetivos
 
-**Sesión 1 · Minuto 00–08 · 8 minutos**
+**Sesión 1 · Viernes 18 de diciembre · Minuto 00–08 · 8 minutos**
 
 ---
 

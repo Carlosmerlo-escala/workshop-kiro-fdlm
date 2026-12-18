@@ -6,7 +6,7 @@
 
 ## 1. Presentación de resultados (8 min)
 
-Cada persona, 2 minutos:
+8 minutos en total: el facilitador reparte el tiempo entre quienes presentan. Cada persona cuenta:
 
 1. Cómo modelaste el giro y por qué
 2. Cómo resolviste la consulta de giros pendientes

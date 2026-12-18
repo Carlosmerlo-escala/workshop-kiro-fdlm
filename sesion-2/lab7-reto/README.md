@@ -166,9 +166,9 @@ git push -u origin reto/NOMBRE
 
 ---
 
-## Prepara 2 minutos de presentación
+## Prepara tu presentación breve
 
-Tres cosas, en el bloque de cierre, 2 minutos por persona:
+Tres cosas, en el bloque de cierre (8 minutos en total; el facilitador reparte el tiempo entre quienes presentan):
 
 1. **Cómo modelaste el giro** y por qué.
 2. **Cómo resolviste la consulta de pendientes.**

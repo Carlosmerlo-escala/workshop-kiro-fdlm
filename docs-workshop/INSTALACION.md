@@ -332,14 +332,14 @@ No te frustres: estos tropiezos son normales y casi todos tienen solución rápi
 |------------|---------------|-----------|
 | `command not found` o `no se reconoce` | La terminal no encuentra el programa recién instalado | Cierra y vuelve a abrir la terminal. Si sigue, reinicia el computador |
 | Kiro no responde en el chat | La sesión se cerró | Vuelve a iniciar sesión con tu AWS Builder ID |
-| Kiro dice que no hay créditos | Se agotó la cuota del mes | Avísale al facilitador; trabajarás en pareja o te asignan una licencia |
+| Kiro dice que no hay créditos | Se agotó la cuota del mes | Avísale al facilitador |
 | `npm install` se queda pegado o falla | Puede ser la red de tu oficina | Prueba desde otra red, o avisa a tu área de tecnología (puede haber un "proxy") |
 | No encuentro Git Bash en Windows | Se instaló con Git | Búscalo en el menú de inicio escribiendo "Git Bash" |
-| La descarga de `uv` falla | Red restringida | Escribe al canal de soporte del workshop antes del día |
-| Nada de esto ayuda | — | Escribe al **canal de soporte del workshop** con una captura de lo que ves. Mejor resolverlo antes que el día de la sesión |
+| La descarga de `uv` falla | Red restringida | Avísale al facilitador antes del día |
+| Nada de esto ayuda | — | Avísale al **facilitador** con una captura de lo que ves. Mejor resolverlo antes que el día de la sesión |
 
-> **Regla de oro:** cuando algo falle, tómale una **captura de pantalla** y compártela en el canal de
-> soporte. Una imagen dice más que mil descripciones, y el facilitador podrá ayudarte más rápido.
+> **Regla de oro:** cuando algo falle, tómale una **captura de pantalla** y compártela con el
+> facilitador. Una imagen dice más que mil descripciones, y el facilitador podrá ayudarte más rápido.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ---
 
-# Lab 7: Reto integrador por equipos
+# Lab 7: Reto integrador individual
 
 **Sesión 2 · Minuto 80–102 · 22 minutos**
 
@@ -12,14 +12,14 @@
 
 ## Formato
 
-Equipos de **2 o 3 personas**, una sola máquina. Quien conduce escribe los prompts; los demás revisan
-lo que va saliendo y piensan el siguiente.
+Trabajo **individual**, en tu propia máquina. Tú escribes los prompts y revisas lo que va saliendo.
+Revisa cada resultado antes de pasar al siguiente: es la forma de encontrar los problemas a tiempo.
 
-No es una concesión por falta de créditos: el que revisa mientras el otro conduce encuentra los
-problemas que el que escribe no ve.
+Si el tiempo no alcanza, prioriza los entregables 1 y 2 en verde y deja el 3 planteado y justificado:
+parcial y verificado vale más que completo y roto.
 
 ```bash
-git checkout -b reto/equipo-N
+git checkout -b reto/NOMBRE
 ```
 
 ---
@@ -59,9 +59,9 @@ Agregar `GIRO` a la tabla de tarifas respetando la estructura que ya existe.
 ### 2. Lógica y tests (4 puntos)
 
 El giro tiene dos momentos —envío y cobro— así que no encaja en `registrarTransaccion` tal como está.
-Decidan cómo modelarlo.
+Decide cómo modelarlo.
 
-**Reutilicen lo que ya existe** (`calcularComision`, `validarMonto`, `validarHorario`) en lugar de
+**Reutiliza lo que ya existe** (`calcularComision`, `validarMonto`, `validarHorario`) en lugar de
 duplicarlo. Es el criterio que más pesa en la evaluación.
 
 Tests de borde obligatorios: monto exactamente en el límite, un peso por encima, y cupo exactamente
@@ -70,7 +70,7 @@ igual al monto. Sí, ese último es el que falló en el Lab 1.
 ### 3. Infraestructura (3 puntos)
 
 Operaciones necesita consultar los giros pendientes de un corresponsal. Con la clave de partición
-actual eso obligaría a recorrer la tabla completa. Resuélvanlo bien y justifiquen la decisión.
+actual eso obligaría a recorrer la tabla completa. Resuélvelo bien y justifica la decisión.
 
 **La plantilla debe seguir validando.** Una plantilla en rojo vale cero en este entregable.
 
@@ -101,13 +101,13 @@ actual eso obligaría a recorrer la tabla completa. Resuélvanlo bien y justifiq
 └──────────────────────────────────────────────────────────────────┘
 ```
 
-**Los dos primeros minutos deciden el resultado.** Los equipos que arrancan generando de inmediato
-terminan con el giro modelado de tres formas distintas. Los que deciden primero escriben un prompt que
+**Los dos primeros minutos deciden el resultado.** Quienes arrancan generando de inmediato
+terminan con el giro modelado de tres formas distintas. Quienes deciden primero escriben un prompt que
 sale bien en el primer intento.
 
 ### Prompts de referencia
 
-No son obligatorios. Están para que no pierdan tiempo en la sintaxis del pedido.
+No son obligatorios. Están para que no pierdas tiempo en la sintaxis del pedido.
 
 **Dominio:**
 
@@ -141,7 +141,7 @@ No son obligatorios. Están para que no pierdan tiempo en la sintaxis del pedido
 ### Lo que suma más allá del puntaje
 
 - **Reutilizó en vez de duplicar.** Lo que más separa un entregable bueno de uno mediocre.
-- **Justificó la decisión de modelado.** Un equipo que puede explicar por qué lo hizo así, entendió
+- **Justificó la decisión de modelado.** Quien puede explicar por qué lo hizo así, entendió
   el problema.
 - **Encontró algo que nadie pidió.** Un caso de borde, una inconsistencia, un permiso de más.
 - **Documentó una limitación conocida.** "Esto no resuelve X" vale más que pretender que sí.
@@ -160,19 +160,19 @@ Y en el chat:
 
 ```bash
 git add -A
-git commit -m "feat: tipo de transaccion GIRO - reto equipo N"
-git push -u origin reto/equipo-N
+git commit -m "feat: tipo de transaccion GIRO - reto NOMBRE"
+git push -u origin reto/NOMBRE
 ```
 
 ---
 
 ## Prepara 2 minutos de presentación
 
-Tres cosas, en el bloque de cierre:
+Tres cosas, en el bloque de cierre, 2 minutos por persona:
 
-1. **Cómo modelaron el giro** y por qué.
-2. **Cómo resolvieron la consulta de pendientes.**
-3. **El prompt que mejor les funcionó**, textual.
+1. **Cómo modelaste el giro** y por qué.
+2. **Cómo resolviste la consulta de pendientes.**
+3. **El prompt que mejor te funcionó**, textual.
 
 El tercer punto es el más útil para la sala. Los prompts que funcionaron son lo que la gente se lleva
 y usa en su trabajo.
@@ -184,11 +184,11 @@ y usa en su trabajo.
 | Problema | Solución |
 |----------|----------|
 | El guardarraíl bloquea el cambio en `tarifas.js` | Es el comportamiento correcto. Confirma cuando te lo pregunte |
-| No saben cómo modelar los dos momentos | Pregúntenle: "dame dos formas de modelar esto, con pros y contras" |
-| La plantilla quedó en rojo | Prioridad uno: en rojo vale cero. Pidan validar y corregir en ciclo |
-| Los tests nuevos rompieron los anteriores | Buena señal: hay una inconsistencia real. Léanla antes de "arreglar" el test |
-| Se acabó el tiempo | Entreguen lo que tengan, en verde. **Parcial y verificado vale más que completo y roto** |
-| Un integrante sin créditos | Conduzcan desde la máquina de quien tenga cuota |
+| No saben cómo modelar los dos momentos | Pregúntale: "dame dos formas de modelar esto, con pros y contras" |
+| La plantilla quedó en rojo | Prioridad uno: en rojo vale cero. Pide validar y corregir en ciclo |
+| Los tests nuevos rompieron los anteriores | Buena señal: hay una inconsistencia real. Léela antes de "arreglar" el test |
+| Se acabó el tiempo | Entrega lo que tengas, en verde. **Parcial y verificado vale más que completo y roto** |
+| Te quedas sin créditos | Avísale al facilitador |
 
 ---
 
@@ -208,7 +208,7 @@ y usa en su trabajo.
 
 ## Para después
 
-Las extensiones naturales del reto, si quieren completarlo con calma.
+Las extensiones naturales del reto, si quieres completarlo con calma.
 
 ### Alarma de giros inmovilizados
 
@@ -250,7 +250,7 @@ Esta es la que vale más que todo el reto, y no la responde ninguna herramienta:
 
 Kiro puede darte el mapa de escenarios y los patrones habituales. La decisión de cuál aplica, con qué
 nivel de riesgo y bajo qué política de la entidad, sigue siendo trabajo humano. Es exactamente el
-tipo de conversación para la que el workshop les liberó tiempo.
+tipo de conversación para la que el workshop te liberó tiempo.
 
 ---
 

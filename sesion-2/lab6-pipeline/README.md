@@ -303,4 +303,4 @@ acceso de larga vida, y ejecución solo desde ramas protegidas con aprobación m
 
 ## Siguiente
 
-[Lab 7: Reto integrador por equipos →](../lab7-reto/README.md)
+[Lab 7: Reto integrador individual →](../lab7-reto/README.md)

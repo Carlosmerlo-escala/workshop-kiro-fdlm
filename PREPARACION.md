@@ -73,7 +73,7 @@ Créditos disponibles: ______________
 ```
 
 Reporta este dato al facilitador. Si tienes **menos de 46 créditos disponibles**, el facilitador
-te asignará una pareja de trabajo o una licencia Pro si hay disponibles.
+te dirá cómo seguir (ver [GESTION-CREDITOS.md](./docs-workshop/GESTION-CREDITOS.md)).
 
 > **Sobre créditos de bienvenida:** la documentación oficial vigente de Kiro
 > ([precios](https://kiro.dev/pricing/) y [facturación](https://kiro.dev/docs/billing/), consultadas el
@@ -254,7 +254,7 @@ Marca todo antes del día del workshop:
 | Problema | Causa probable | Solución |
 |----------|----------------|----------|
 | Kiro no responde en el chat | Sesión expirada | Cerrar y volver a iniciar sesión con Builder ID |
-| Kiro responde "sin créditos" | Cuota mensual agotada | Ver [GESTION-CREDITOS.md](./docs-workshop/GESTION-CREDITOS.md); trabajar en pareja |
+| Kiro responde "sin créditos" | Cuota mensual agotada | Ver [GESTION-CREDITOS.md](./docs-workshop/GESTION-CREDITOS.md) y avisar al facilitador |
 | `uvx: command not found` | `uv` no está en el PATH | Reabrir la terminal; si persiste, reinstalar `uv` |
 | `npm install` falla por proxy corporativo | Red restringida | Configurar `npm config set proxy` con los datos de TI |
 | `node: command not found` en la terminal de Kiro | Terminal abierta antes de instalar Node | Cerrar y reabrir la terminal integrada |

@@ -6,13 +6,13 @@
 
 ## 1. Presentación de resultados (8 min)
 
-Cada equipo, 2 minutos:
+Cada persona, 2 minutos:
 
-1. Cómo modelaron el giro y por qué
-2. Cómo resolvieron la consulta de giros pendientes
-3. **El prompt que mejor les funcionó**, leído textualmente
+1. Cómo modelaste el giro y por qué
+2. Cómo resolviste la consulta de giros pendientes
+3. **El prompt que mejor te funcionó**, leído textualmente
 
-Mientras escuchas, anota los prompts de los otros equipos. Es lo que te vas a llevar y usar.
+Mientras escuchas, anota los prompts de las demás personas. Es lo que te vas a llevar y usar.
 
 ### Puntaje
 
@@ -23,7 +23,7 @@ El facilitador suma con la rúbrica de [lab7-reto](./lab7-reto/README.md#rúbric
 | Mejor solución integral | Mayor puntaje total |
 | Mejor decisión de arquitectura | Modelado del giro y consulta de pendientes |
 | Mejor prompt | Votación de la sala |
-| Mejor hallazgo | El equipo que encontró algo que nadie pidió |
+| Mejor hallazgo | La persona que encontró algo que nadie pidió |
 
 ---
 
@@ -180,15 +180,12 @@ referencia razonable de lo que consume una jornada real de desarrollo asistido.
 | Reglas de cfn-guard | <https://github.com/aws-cloudformation/cloudformation-guard> |
 | GitHub Actions | <https://docs.github.com/actions> |
 | Repositorio de este workshop | `[URL DEL REPO]` |
-| Canal de soporte post-workshop | `[POR DEFINIR]` |
 
 ---
 
 ## Feedback
 
-> Encuesta de cierre: `[URL POR DEFINIR]`
-
-Cuatro preguntas que de verdad nos sirven:
+Cuatro preguntas que de verdad nos sirven, para responder en voz alta o contárselas al facilitador:
 
 1. ¿Qué lab te resultó más útil y por qué?
 2. ¿Qué lab sobraba o se sentía apurado?

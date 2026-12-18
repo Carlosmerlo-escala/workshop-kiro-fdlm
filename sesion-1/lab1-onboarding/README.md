@@ -196,7 +196,7 @@ git commit -m "docs: onboarding del modulo corresponsales y correccion de valida
 | No encuentra ningún defecto | El prompt fue muy abierto. Pide categorías concretas: casos de borde, validación de entradas |
 | Modificó código cuando solo pediste documentar | `git diff` para ver el alcance; `git checkout -- <archivo>` para revertir |
 | El test generado pasa de entrada | No está probando el borde. Pídele el caso exacto: monto **igual** al cupo |
-| Se te acabaron los créditos | Avisa al facilitador. Sigue en pareja y consulta `soluciones/docs/` |
+| Se te acabaron los créditos | Avisa al facilitador. Sigue con lo que ya está en `soluciones/docs/` |
 
 ---
 

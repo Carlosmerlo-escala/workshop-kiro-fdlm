@@ -359,8 +359,6 @@ Después del rollback: verificar que las alarmas vuelven a estado OK y que la DL
 | Comisiones sin liquidar por más de un ciclo | Área de red de corresponsales | Mismo día |
 | Duplicados con la misma referencia de idempotencia | Plataforma, prioridad alta | Inmediato |
 
-Contactos y canales: `[POR DEFINIR]`
-
 ---
 
 ## Verificación posterior al incidente

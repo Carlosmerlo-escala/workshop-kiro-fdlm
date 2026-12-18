@@ -86,7 +86,7 @@ documentación oficial y a un validador cambia la ecuación.
 - [ ] La lógica de negocio adaptada a un handler de Lambda, con idempotencia resuelta
 - [ ] Un pipeline de CI/CD que valida código **e infraestructura** en cada cambio
 - [ ] Documentación de arquitectura y runbook operativo generados desde el código real
-- [ ] Un reto integrador resuelto en equipo
+- [ ] Un reto integrador resuelto por ti
 
 ---
 
@@ -164,7 +164,7 @@ fácil; llegar a una plantilla correcta, segura y documentada es el trabajo real
 | 18–52 | [Lab 5: Infraestructura generada y validada con Kiro](./lab5-iac/README.md) | 34 |
 | 52–60 | Break | 8 |
 | 60–80 | [Lab 6: El pipeline que valida siempre](./lab6-pipeline/README.md) | 20 |
-| 80–102 | [Lab 7: Reto integrador por equipos](./lab7-reto/README.md) | 22 |
+| 80–102 | [Lab 7: Reto integrador individual](./lab7-reto/README.md) | 22 |
 | 102–120 | [Resultados, plan de adopción y cierre](./99-cierre-final.md) | 18 |
 
 El Lab 5 se lleva el bloque más grande a propósito: es donde está el valor de la sesión.

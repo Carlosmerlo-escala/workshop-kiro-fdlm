@@ -18,7 +18,6 @@ hacer en cada sesión.
 | **Para quién** | Cualquier persona con curiosidad. No se necesita experiencia previa |
 | **Idioma** | Español |
 | **Fechas** | Sesión 1: viernes 18 de diciembre · Sesión 2: miércoles 23 de diciembre (5 días entre ambas, con fin de semana en medio) |
-| **Horario** | `[POR DEFINIR]`: horario aún sin confirmar (2 horas por sesión) |
 | **Herramienta principal** | [Kiro](https://kiro.dev), el asistente de desarrollo con IA de AWS |
 
 ---
@@ -188,7 +187,7 @@ entre leer el paso, esperar la generación y revisar el resultado.
 | 18–52 | [Lab 5: Infraestructura generada y validada con Kiro](./sesion-2/lab5-iac/README.md) | Hands-on | 34 | 6 |
 | 52–60 | Break | — | 8 | — |
 | 60–80 | [Lab 6: El pipeline que valida siempre](./sesion-2/lab6-pipeline/README.md) | Hands-on | 20 | 3 |
-| 80–102 | [Lab 7: Reto integrador por equipos](./sesion-2/lab7-reto/README.md) | Reto | 22 | libre |
+| 80–102 | [Lab 7: Reto integrador individual](./sesion-2/lab7-reto/README.md) | Reto | 22 | libre |
 | 102–120 | [Resultados, plan de adopción y cierre](./sesion-2/99-cierre-final.md) | Presentación | 18 | — |
 
 ### Ruta guiada y "para después"
@@ -230,7 +229,7 @@ Entre las dos sesiones pasan 5 días (viernes 18 → miércoles 23 de diciembre)
 intervalo está en [PREPARACION.md](./PREPARACION.md#entre-las-dos-sesiones).
 
 > ¿Nunca instalaste nada de esto? Es normal, y la guía está hecha exactamente para ese caso. Si te
-> atascas, escribe al canal de soporte del workshop antes del día de la sesión.
+> atascas, avísale al facilitador antes del día de la sesión.
 
 ---
 
@@ -341,8 +340,8 @@ Tres reglas que hacen la diferencia en este workshop:
    que generaron.
 2. **Verifica siempre.** Kiro genera rápido y a veces se equivoca. Cada lab termina con una
    comprobación sencilla de que lo que se generó funciona.
-3. **Trabaja en parejas.** Especialmente si vienen de perfiles distintos. Una persona conduce Kiro y
-   otra piensa el siguiente paso o aporta la mirada de negocio. Rinde más que trabajar en solitario.
+3. **Trabaja a tu ritmo, con tu propia máquina.** Todo el workshop es individual: tú conduces Kiro y
+   tú piensas el siguiente paso. Si algo no queda claro, pregúntale al facilitador.
 
 ### Para todos los perfiles
 
@@ -350,24 +349,13 @@ Este workshop reúne a personas con y sin experiencia técnica, y así funciona 
 
 - **Si vienes de negocio o no programas:** puedes seguir cada paso copiando y pegando los prompts,
   sin necesidad de entender el código. Lo importante que te llevas es *cuándo* y *para qué* usar la
-  herramienta, y qué significa para los tiempos y el crecimiento. Emparéjate con alguien técnico y
-  aporta la pregunta de negocio: "¿esto cuánto nos ahorraría?", "¿esto lo podríamos vender?".
+  herramienta, y qué significa para los tiempos y el crecimiento. Hazte la pregunta de negocio en
+  cada lab: "¿esto cuánto nos ahorraría?", "¿esto lo podríamos vender?".
 - **Si vienes de tecnología:** tienes espacio para profundizar. Cada lab tiene una sección
   **Para después** con extensiones más avanzadas.
 
 Nadie se queda por fuera. El objetivo compartido es el mismo: ver con los propios ojos cómo esta
 herramienta cambia la velocidad a la que se construye.
-
----
-
-## Contacto
-
-| Rol | Nombre | Contacto |
-|-----|--------|----------|
-| Facilitador principal | `[POR DEFINIR]` | `[POR DEFINIR]` |
-| Soporte técnico | `[POR DEFINIR]` | `[POR DEFINIR]` |
-| Contraparte Fundación de la Mujer | `[POR DEFINIR]` | `[POR DEFINIR]` |
-| Canal de soporte durante el workshop | `[POR DEFINIR]` | `[POR DEFINIR]` |
 
 ---
 

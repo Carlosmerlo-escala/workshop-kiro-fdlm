@@ -117,12 +117,11 @@ Riesgos y qué hacer:
 
 | Riesgo | Recomendación concreta |
 |--------|------------------------|
-| Participante que ya gastó créditos en diciembre | Pedirle el saldo antes del viernes 18. Con menos de 46, va en **pareja** (una máquina, una cuota) |
+| Participante que ya gastó créditos en diciembre | Pedirle el saldo antes del viernes 18. Con menos de 46, avisar al facilitador antes del viernes 18 |
 | Gasto de créditos entre sesiones | Indicar que no usen Kiro por su cuenta del 19 al 22 de diciembre |
-| Sesión 1 más cara de lo estimado | En el cierre de la Sesión 1 cada persona anota su saldo. Con menos de 30, pareja en la Sesión 2 |
-| Se agota la cuota en la Sesión 2 | Recortar en este orden: (1) las iteraciones del Lab 5, (2) el Lab 7 se sigue en pareja o solo en observación, (3) pasar al Lab 6 con `soluciones/` |
+| Sesión 1 más cara de lo estimado | En el cierre de la Sesión 1 cada persona anota su saldo. Con menos de 30, avisar al facilitador antes de la Sesión 2 |
+| Se agota la cuota en la Sesión 2 | Recortar en este orden: (1) las iteraciones del Lab 5, (2) el Lab 7 se acorta a los entregables 1 y 2, (3) pasar al Lab 6 con `soluciones/` |
 | Hooks de tipo agente | Usar solo hooks de comando (cuestan cero créditos) |
-| Muchas personas sin margen | Trabajar en **parejas desde el inicio de la Sesión 2**: dobla el margen y el Lab 5 es el más caro |
 
 Alternativa de contingencia, solo si hay personas sin cuota: la documentación de Kiro indica que la
 **primera subida** de Free a un plan de pago da el resto del mes sin costo en Pro y 500 créditos de prueba válidos 12
@@ -155,14 +154,12 @@ en Kiro con él. Obtiene 50 créditos mensuales.
    prueba de una línea.
 2. **Cuota intacta.** Pedir en la preparación que no consuman créditos explorando por su cuenta la
    semana previa ni **entre las dos sesiones**. Suena contraintuitivo, pero es la diferencia entre terminar el Lab 7 y no llegar.
-3. **Trabajo en parejas.** Dos personas, una máquina, una cuota. Además mejora el aprendizaje: uno
-   conduce, el otro piensa el prompt. Duplica el margen de créditos.
-4. **Usar `Auto`, no modelos premium.** Es lo más eficiente por crédito y en el plan Free es de todos
+3. **Usar `Auto`, no modelos premium.** Es lo más eficiente por crédito y en el plan Free es de todos
    modos la única ruta razonable.
-5. **Sesiones Vibe, no Spec.** Todos los labs de este workshop están diseñados para ejecutarse en
+4. **Sesiones Vibe, no Spec.** Todos los labs de este workshop están diseñados para ejecutarse en
    modo Vibe. La sesión Spec se muestra como **demo del facilitador** en el bloque teórico, no como
    ejercicio individual, precisamente por su costo en créditos.
-6. **Hooks de tipo comando, no de tipo agente,** para las automatizaciones repetitivas. Un hook que
+5. **Hooks de tipo comando, no de tipo agente,** para las automatizaciones repetitivas. Un hook que
    corre `npx eslint` cuesta cero créditos. Uno que invoca al agente, no.
 
 ### Aclaración importante sobre AWS Skill Builder
@@ -187,11 +184,10 @@ espere el día del workshop una activación que no va a llegar.
 
 Plan de contingencia, en orden:
 
-1. **Reasignar a parejas.** El facilitador junta a quien se quedó sin cuota con alguien que tenga margen.
-2. **Continuar con `soluciones/`.** Cada lab tiene su resultado de referencia. El participante sigue el
+1. **Continuar con `soluciones/`.** Cada lab tiene su resultado de referencia. El participante sigue el
    razonamiento, lee el artefacto y participa del review sin generar.
-3. **Seguir la demo del facilitador.** Los labs 5 y 6 se pueden seguir en modo observación con valor real.
-4. **Cuenta de respaldo del facilitador.** Tener una cuenta Pro propia para demostrar en vivo lo que
+2. **Seguir la demo del facilitador.** Los labs 5 y 6 se pueden seguir en modo observación con valor real.
+3. **Cuenta de respaldo del facilitador.** Tener una cuenta Pro propia para demostrar en vivo lo que
    los participantes no puedan ejecutar.
 
 ---
